@@ -1,14 +1,9 @@
-// ===== Configuração: edite aqui =====
-const WHATSAPP = '5532999996976'; // DDI + DDD + número, só dígitos
-const VAGAS_LANCAMENTO = 3;       // atualize a cada cliente de lançamento fechado (3 → 0)
-const TOTAL_LANCAMENTO = 3;
-const MSG_BASE = 'Olá, Wagner! Vim pelo site e quero um convite';
+// Configuração em js/config.js
+const { VAGAS_LANCAMENTO, TOTAL_LANCAMENTO } = window.CR;
 
 // Links de WhatsApp com mensagem pronta (data-wa="complemento")
 document.querySelectorAll('[data-wa]').forEach((a) => {
-  const extra = a.dataset.wa.trim();
-  const msg = extra ? `${MSG_BASE} ${extra}.` : `${MSG_BASE}.`;
-  a.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
+  a.href = window.CR.waLink(a.dataset.wa.trim());
   a.target = '_blank';
   a.rel = 'noopener';
 });

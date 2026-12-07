@@ -93,3 +93,24 @@ html:has(dialog[open]){overflow:hidden}
 .why{max-width:640px;margin:0 auto 30px;padding:18px 22px;background:var(--bg);border-left:2px solid var(--accent);text-align:left;font-size:15.5px;color:var(--muted);line-height:1.6}
 .why b{display:block;color:var(--ink);font-family:var(--display);font-size:21px;font-weight:600;margin-bottom:4px}
 @media(max-width:560px){.f-prices{flex-wrap:nowrap;gap:8px}.f-prices div{min-width:0;flex:1;padding:12px 6px}.f-prices b{font-size:27px}.f-prices span{font-size:10.5px;letter-spacing:.08em}}
+
+/* ===== Especial de Natal ===== */
+.natal-pill{display:inline-block;margin-bottom:16px;padding:8px 14px;border:1px solid #C9A45C;background:#0F2E23;color:#F3EAD8;font-size:13px;letter-spacing:.04em;transition:transform .2s}
+.natal-pill:hover{transform:translateY(-2px)}
+.natal-sec{background:linear-gradient(180deg,var(--bg) 0%,#F1E9DA 100%)}
+.natal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:start}
+@media(max-width:900px){.natal-grid{grid-template-columns:1fr;max-width:420px;margin-inline:auto}}
+.natal-card{position:relative;display:block;background:var(--card);border:1px solid var(--line);padding:14px;transition:transform .25s,box-shadow .25s}
+.natal-card:hover{transform:translateY(-4px);box-shadow:0 30px 50px -30px rgba(43,38,32,.45)}
+.natal-card.top{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.natal-card img{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;object-position:top;max-height:440px;background:#0F2E23}
+.natal-card div{padding:16px 6px 6px}
+.natal-card h3{font-size:26px}
+.natal-card p{color:var(--muted);font-size:15px;margin-bottom:10px}
+.natal-card span:not(.badge){color:var(--accent);font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+.natal-card .badge{z-index:1}
+.natal-prazo{text-align:center;color:var(--muted);margin:34px 0 22px;font-size:16px}
+.natal-prazo b{color:var(--ink)}
+.ex-natal{display:block;text-align:center;margin-top:14px;font-size:13.5px;color:var(--accent);font-weight:600;letter-spacing:.03em}
+.ex-natal:hover{text-decoration:underline}
+@media(max-width:900px){.natal-card img{max-height:300px}}

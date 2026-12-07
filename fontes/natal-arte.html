@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<!-- Fonte da arte do plano Arte (Natal). Renderizada em 1080x1920 para gerar exemplos/natal/arte-natal.jpg -->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;font-family:'Jost',sans-serif}
+.arte{position:relative;width:1080px;height:1920px;background:radial-gradient(ellipse at 50% 30%,#22503E 0%,#0F2E23 62%,#0A2219 100%);color:#FBF6EC;text-align:center;overflow:hidden}
+.moldura{position:absolute;inset:44px;border:2px solid rgba(201,164,92,.75)}
+.moldura::after{content:"";position:absolute;inset:14px;border:1px solid rgba(201,164,92,.4)}
+.neve i{position:absolute;border-radius:50%;background:#fff}
+.conteudo{position:relative;z-index:1;padding-top:128px}
+.kicker{font-size:30px;letter-spacing:.36em;text-transform:uppercase;color:#C9A45C}
+.guirlanda{position:relative;width:740px;height:740px;margin:30px auto 0;display:grid;place-items:center}
+.guirlanda img{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 30px 50px rgba(0,0,0,.4))}
+.dentro{position:relative;padding-bottom:70px}
+.dentro small{display:block;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:54px;color:#E8D3A0}
+.dentro h1{font-family:'Pinyon Script',cursive;font-weight:400;font-size:156px;line-height:1;color:#fff;margin:6px 0 10px}
+.dentro .fam{font-family:'Cormorant Garamond',serif;font-size:56px;letter-spacing:.08em}
+.frase{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:54px;line-height:1.3;max-width:820px;margin:30px auto 0;color:#F3EAD8}
+.orn{color:#C9A45C;letter-spacing:.6em;font-size:26px;margin:36px 0 22px}
+.data{font-size:34px;letter-spacing:.3em;text-transform:uppercase;color:#E8D3A0}
+.hora{font-family:'Cormorant Garamond',serif;font-size:120px;line-height:1.05;font-weight:500;color:#fff}
+.local{font-size:34px;line-height:1.5;color:#F3EAD8;margin-top:18px}
+.local b{font-weight:600;color:#fff}
+.extras{display:flex;justify-content:center;gap:24px;margin-top:36px}
+.extras div{border:1px solid rgba(201,164,92,.55);padding:18px 26px;font-size:28px;color:#F3EAD8;line-height:1.35}
+.extras b{display:block;color:#E8D3A0;font-size:22px;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
+.confirme{margin-top:34px;font-size:32px;color:#E8D3A0}
+.confirme b{color:#fff;font-weight:600}
+.assin{position:absolute;left:0;right:0;bottom:78px;font-size:20px;letter-spacing:.3em;text-transform:uppercase;color:rgba(232,211,160,.55)}
+</style>
+</head>
+<body>
+<div class="arte">
+  <div class="neve" id="neve"></div>
+  <div class="moldura"></div>
+  <div class="conteudo">
+    <div class="kicker">Convidamos você para a</div>
+    <div class="guirlanda">
+      <img src="../exemplos/natal/guirlanda.svg" alt="">
+      <div class="dentro"><small>Ceia de</small><h1>Natal</h1><div class="fam">Família Oliveira</div></div>
+    </div>
+    <p class="frase">Este ano, a ceia é na casa da Vó Lúcia.<br>E a mesa só fica completa com você.</p>
+    <div class="orn">✦ ✦ ✦</div>
+    <div class="data">Quinta · 24 de dezembro</div>
+    <div class="hora">19h30</div>
+    <div class="local"><b>Casa da Vó Lúcia</b><br>Rua das Acácias, 120 · São Mateus · Juiz de Fora</div>
+    <div class="extras">
+      <div><b>Traje</b>um toque de vermelho ❤️</div>
+      <div><b>Amigo secreto</b>até R$ 80</div>
+    </div>
+    <div class="confirme">Confirme com a <b>Carla</b> até 20/12</div>
+  </div>
+  <div class="assin">Convites Refinados</div>
+</div>
+<script>
+// neve fixa (semente fixa para a arte sair sempre igual)
+let s = 11; const r = () => (s = (s * 9301 + 49297) % 233280) / 233280;
+const n = document.getElementById('neve');
+for (let i = 0; i < 140; i++) {
+  const el = document.createElement('i'); const t = (r() * 6 + 2).toFixed(1);
+  el.style.cssText = `left:${r() * 1080}px;top:${r() * 1920}px;width:${t}px;height:${t}px;opacity:${(r() * .45 + .15).toFixed(2)}`;
+  n.appendChild(el);
+}
+</script>
+</body>
+</html>
