@@ -1,6 +1,7 @@
 // ===== Configuração: edite aqui =====
-const WHATSAPP = '5532900000000'; // TODO: seu número com DDI + DDD, só dígitos
-const VAGAS_FUNDADOR = 10;        // atualize a cada cliente fundador fechado (10 → 0)
+const WHATSAPP = '5532999996976'; // DDI + DDD + número, só dígitos
+const VAGAS_LANCAMENTO = 3;       // atualize a cada cliente de lançamento fechado (3 → 0)
+const TOTAL_LANCAMENTO = 3;
 const MSG_BASE = 'Olá, Wagner! Vim pelo site e quero um convite';
 
 // Links de WhatsApp com mensagem pronta (data-wa="complemento")
@@ -12,10 +13,10 @@ document.querySelectorAll('[data-wa]').forEach((a) => {
   a.rel = 'noopener';
 });
 
-// Vagas de fundador (escassez real, atualizada manualmente)
-document.querySelectorAll('[data-vagas]').forEach((el) => { el.textContent = VAGAS_FUNDADOR; });
+// Vagas de lançamento (escassez real, atualizada manualmente)
+document.querySelectorAll('[data-vagas]').forEach((el) => { el.textContent = VAGAS_LANCAMENTO; });
 const barra = document.querySelector('[data-vagas-bar]');
-if (barra) barra.style.width = `${(VAGAS_FUNDADOR / 10) * 100}%`;
+if (barra) barra.style.width = `${(VAGAS_LANCAMENTO / TOTAL_LANCAMENTO) * 100}%`;
 
 // Demonstração: o nome digitado aparece no convite
 const entrada = document.getElementById('demo-nome');

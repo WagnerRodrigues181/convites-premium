@@ -76,3 +76,20 @@ html:has(dialog[open]){overflow:hidden}
 .float-wa.show{opacity:1;transform:none;pointer-events:auto}
 
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* Topbar com link para as vagas */
+.topbar a{text-decoration:underline;text-underline-offset:3px}
+
+/* Comparativo com 2 colunas */
+.cmp-2{grid-template-columns:repeat(2,1fr);max-width:780px;margin-inline:auto}
+@media(max-width:900px){.cmp-2{grid-template-columns:1fr}}
+
+/* Lançamento: passo a passo didático */
+.l-steps{list-style:none;counter-reset:l;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:34px 0 6px;text-align:left}
+@media(max-width:760px){.l-steps{grid-template-columns:1fr}}
+.l-steps li{counter-increment:l;border-top:1px solid var(--accent);padding-top:14px;font-size:15px;color:var(--muted);line-height:1.5}
+.l-steps li::before{content:counter(l);display:block;font-family:var(--display);font-style:italic;font-size:34px;line-height:1;color:var(--accent);margin-bottom:6px}
+.l-steps b{display:block;color:var(--ink);font-weight:600;font-size:16px;margin-bottom:4px}
+.why{max-width:640px;margin:0 auto 30px;padding:18px 22px;background:var(--bg);border-left:2px solid var(--accent);text-align:left;font-size:15.5px;color:var(--muted);line-height:1.6}
+.why b{display:block;color:var(--ink);font-family:var(--display);font-size:21px;font-weight:600;margin-bottom:4px}
+@media(max-width:560px){.f-prices{flex-wrap:nowrap;gap:8px}.f-prices div{min-width:0;flex:1;padding:12px 6px}.f-prices b{font-size:27px}.f-prices span{font-size:10.5px;letter-spacing:.08em}}
