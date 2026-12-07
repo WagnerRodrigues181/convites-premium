@@ -5,7 +5,7 @@ window.CR = {
   TOTAL_LANCAMENTO: 3,
   MSG_BASE: 'Olá, Wagner! Vim pelo site e quero um convite',
   // [preço normal, preço de lançamento]
-  PRECOS: { arte: [47, 19], interativo: [127, 49], vip: [197, 79] },
+  PRECOS: { arte: [25, 10], interativo: [127, 49], vip: [197, 79] },
 };
 window.CR.waLink = (extra) => {
   const msg = extra ? `${window.CR.MSG_BASE} ${extra}.` : `${window.CR.MSG_BASE}.`;

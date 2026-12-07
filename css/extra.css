@@ -114,3 +114,6 @@ html:has(dialog[open]){overflow:hidden}
 .ex-natal{display:block;text-align:center;margin-top:14px;font-size:13.5px;color:var(--accent);font-weight:600;letter-spacing:.03em}
 .ex-natal:hover{text-decoration:underline}
 @media(max-width:900px){.natal-card img{max-height:300px}}
+
+/* Rodapé: responsável */
+footer .resp{display:block;font-family:var(--display);font-style:italic;font-size:17px;color:var(--ink);margin:-2px 0 6px}
