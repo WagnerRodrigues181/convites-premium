@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Convites Refinados · Convites digitais interativos</title>
+<meta name="description" content="Convite que é um site só da sua festa: nome de cada convidado, contagem regressiva, mapa, confirmação pelo WhatsApp e presente via Pix. Prévia em até 24h.">
+<meta property="og:title" content="Convites Refinados · Seu convidado abre, se emociona e confirma">
+<meta property="og:description" content="Convites digitais interativos feitos à mão. Prévia em até 24h e garantia: amou ou seu sinal de volta.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#FBF8F3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600;700&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body>
+
+<!-- Escassez real: só existem 10 vagas de fundador (número controlado em js/main.js) -->
+<div class="topbar">🎖️ Oferta de fundador: 25% off nos 10 primeiros convites · <span data-vagas>10</span> vagas restantes</div>
+
+<header class="nav">
+  <div class="wrap">
+    <div class="logo">Convites Refinados<small>Juiz de Fora · MG</small></div>
+    <nav class="nav-links"><a href="#como">Como funciona</a><a href="#precos">Preços</a><a href="#garantia">Garantia</a><a href="#duvidas">Dúvidas</a></nav>
+    <a class="btn btn-primary nav-cta" data-wa href="#pedido"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><use href="#wa"/></svg><span>Falar no WhatsApp</span></a>
+  </div>
+</header>
+
+<main>
+<!-- HERO: promessa específica + demonstração interativa + pessoa real + reversão de risco -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">Convites digitais interativos</span>
+      <h1>Seu convidado abre, <em>se emociona</em> e confirma presença em um toque.</h1>
+      <p class="lead">Um convite que é um site só da sua festa — com o nome de cada convidado, contagem regressiva, mapa, confirmação pelo WhatsApp e presente via Pix. Prévia pronta em até 24h.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" data-wa href="#pedido"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><use href="#wa"/></svg> Quero meu convite</a>
+        <a class="btn btn-ghost" href="#teste">Testar o convite →</a>
+      </div>
+      <ul class="assure"><li>Amou ou seu sinal de volta</li><li>Sem app para baixar</li><li>A partir de R$ 47</li></ul>
+      <a class="by" href="#sobre">
+        <img src="assets/img/wagner.jpg" alt="Foto de Wagner" width="46" height="46">
+        <span>Criado à mão por <b>Wagner</b><br>Formação Full-Stack · Trybe</span>
+      </a>
+    </div>
+
+    <div class="hero-visual">
+      <div class="phone-wrap">
+        <div class="float-card fc1">✅ Tia Rose confirmou<small>2 pessoas · agora mesmo</small></div>
+        <div class="phone" aria-label="Exemplo de convite no celular"><div class="phone-notch"></div>
+          <div class="screen">
+            <div class="inv-orn">✦ ✦ ✦</div>
+            <div class="inv-hello">Olá, <span id="demo-saida">Tia Cláudia e Tio Beto</span>!</div>
+            <div class="inv-pre">Com imensa alegria, convidamos para o casamento de</div>
+            <div class="inv-name">Ana &amp; Pedro</div>
+            <div class="inv-date">Sábado · 13 de fevereiro · 17h</div>
+            <div class="countdown" data-alvo="2027-02-13T17:00:00-03:00">
+              <div><b data-cd="d">68</b><span>dias</span></div><div><b data-cd="h">08</b><span>horas</span></div><div><b data-cd="m">42</b><span>min</span></div><div><b data-cd="s">17</b><span>seg</span></div>
+            </div>
+            <span class="inv-btn primary">Confirmar presença</span>
+            <span class="inv-btn">📍 Como chegar</span>
+            <span class="inv-btn">🎁 Presentear via Pix</span>
+          </div>
+        </div>
+        <div class="float-card fc2">💌 42 de 80 já confirmaram<small>atualizado em tempo real</small></div>
+      </div>
+      <!-- Demonstração > depoimento: a pessoa vê o próprio nome no convite -->
+      <div class="try" id="teste">
+        <label for="demo-nome">Teste agora: digite seu nome</label>
+        <input id="demo-nome" type="text" maxlength="32" placeholder="Ex.: Família Souza" autocomplete="off">
+        <small>É assim que cada convidado recebe o convite no pacote VIP.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="trust"><div class="wrap"><span>⚡ Prévia em até 24h</span><span>🛡️ Garantia Convite Perfeito</span><span>📱 Abre em qualquer celular</span><span>💬 Atendimento humano</span></div></div>
+
+<!-- AUTOSSELEÇÃO: micro-compromisso + mensagem de WhatsApp já contextualizada -->
+<section class="events-sec">
+  <div class="wrap">
+    <div class="sec-head center"><span class="eyebrow">Para todo grande momento</span><h2>Para qual festa é o seu convite?</h2><p class="lead">Toque na sua e me chame — a mensagem já vai pronta.</p></div>
+    <div class="events">
+      <a class="chip" data-wa="para um casamento" href="#pedido">💍 Casamento</a>
+      <a class="chip" data-wa="para uma festa de 15 anos" href="#pedido">👑 15 anos</a>
+      <a class="chip" data-wa="para um aniversário infantil" href="#pedido">🎈 Aniversário infantil</a>
+      <a class="chip" data-wa="para um aniversário" href="#pedido">🥂 Aniversário adulto</a>
+      <a class="chip" data-wa="para um chá revelação" href="#pedido">🍼 Chá revelação</a>
+      <a class="chip" data-wa="para um chá de bebê" href="#pedido">🧸 Chá de bebê</a>
+      <a class="chip" data-wa="para um batizado" href="#pedido">🕊️ Batizado</a>
+      <a class="chip" data-wa="para bodas" href="#pedido">💛 Bodas</a>
+      <a class="chip" data-wa="para uma formatura" href="#pedido">🎓 Formatura</a>
+      <a class="chip" data-wa="para uma confraternização" href="#pedido">🎄 Confraternização</a>
+    </div>
+  </div>
+</section>
+
+<!-- DOR -->
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head center"><span class="eyebrow">A gente entende</span><h2>Organizar uma festa já dá trabalho demais.</h2><p class="lead">O convite não deveria ser mais uma dor de cabeça. Mas, do jeito comum, ele vira:</p></div>
+    <div class="grid g3">
+      <div class="card pain-card"><div class="x">✕</div><h3>Mais uma imagem perdida no grupo</h3><p>Seu convite some entre bom-dias e figurinhas. Metade não vê; a outra metade esquece.</p></div>
+      <div class="card pain-card"><div class="x">✕</div><h3>A caça às confirmações</h3><p>Áudio, print, “vou sim, acho”… e na véspera você ainda não sabe quantos salgados pedir.</p></div>
+      <div class="card pain-card"><div class="x">✕</div><h3>“Qual é o endereço mesmo?”</h3><p>Você responde a mesma pergunta 30 vezes — e alguém ainda vai parar no lugar errado.</p></div>
+    </div>
+    <p class="pivot">E se o próprio convite <span>cuidasse disso por você?</span></p>
+  </div>
+</section>
+
+<!-- FACILIDADE -->
+<section id="como">
+  <div class="wrap">
+    <div class="sec-head center"><span class="eyebrow">Simples assim</span><h2>Seu convite pronto em 3 passos</h2><p class="lead">Você só conta como sonhou a festa. O resto é comigo.</p></div>
+    <div class="grid g3">
+      <div class="step"><span class="n">1</span><h3>Conte sobre a festa</h3><p>Pelo WhatsApp, em 5 minutinhos: nome, data, local e o estilo que você ama.</p></div>
+      <div class="step"><span class="n">2</span><h3>Receba a prévia em até 24h</h3><p>Você vê o convite funcionando no seu celular e pede os ajustes que quiser.</p></div>
+      <div class="step"><span class="n">3</span><h3>Envie e acompanhe</h3><p>Aprovou? É só mandar o link. As confirmações chegam direto no seu WhatsApp.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- VALOR PERCEBIDO -->
+<section class="alt features">
+  <div class="wrap">
+    <div class="sec-head center"><span class="eyebrow">O que vem no seu convite</span><h2>Tudo o que um convite deveria fazer</h2><p class="lead">E que uma imagem no grupo nunca vai conseguir.</p></div>
+    <div class="grid g4">
+      <div class="card feat"><span class="ic-emoji">💌</span><h3>Nome de cada convidado <span class="tag-vip">VIP</span></h3><p>“Olá, Família Souza!” — cada pessoa se sente esperada de verdade.</p></div>
+      <div class="card feat"><span class="ic-emoji">⏳</span><h3>Contagem regressiva</h3><p>Cria clima de expectativa toda vez que alguém abre o link.</p></div>
+      <div class="card feat"><span class="ic-emoji">✅</span><h3>Confirmação em 1 toque</h3><p>O convidado confirma e você recebe a mensagem pronta no WhatsApp.</p></div>
+      <div class="card feat"><span class="ic-emoji">📍</span><h3>Mapa com rota</h3><p>Abre direto no Google Maps ou Waze. Ninguém se perde.</p></div>
+      <div class="card feat"><span class="ic-emoji">🎁</span><h3>Presente via Pix</h3><p>Chave Pix ou lista de presentes, de um jeito elegante e discreto.</p></div>
+      <div class="card feat"><span class="ic-emoji">📸</span><h3>Galeria de fotos</h3><p>Ensaio, ultrassom, fotos da família — conte a sua história.</p></div>
+      <div class="card feat"><span class="ic-emoji">👵</span><h3>Funciona até no celular da vovó</h3><p>É só um link. Nada para baixar, nada para cadastrar.</p></div>
+      <div class="card feat"><span class="ic-emoji">💛</span><h3>Agradecimento pós-festa <span class="tag-vip">VIP</span></h3><p>Uma mensagem com fotos do dia para quem esteve lá.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ANCORAGEM HONESTA -->
+<section>
+  <div class="wrap">
+    <div class="sec-head center"><span class="eyebrow">Faça as contas</span><h2>Compare antes de decidir</h2><p class="lead">Para uma festa com 80 convidados:</p></div>
+    <div class="cmp">
+      <div class="card"><h3>Convite impresso</h3><div class="cost">R$ 320 a 640</div><div class="cost-note">R$ 4 a 8 por unidade + entrega</div>
+        <ul><li class="yes">Bonito na mão</li><li class="no">Você entrega um por um</li><li class="no">Confirmação manual</li><li class="no">Sem mapa nem Pix</li></ul></div>
+      <div class="card"><h3>Arte simples (imagem)</h3><div class="cost">R$ 20 a 60</div><div class="cost-note">um arquivo de imagem</div>
+        <ul><li class="yes">Rápido</li><li class="no">Some no meio do grupo</li><li class="no">Confirmação manual</li><li class="no">Igual para todo mundo</li></ul></div>
+      <div class="card win"><span class="badge">Mais completo</span><h3>Convite Refinado</h3><div class="cost">R$ 127</div><div class="cost-note">≈ R$ 1,59 por convidado · convite interativo</div>
+        <ul><li class="yes">Link exclusivo da sua festa</li><li class="yes">Confirmação automática</li><li class="yes">Mapa, Pix e fotos</li><li class="yes">Pronto em até 24h</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- PREÇOS: 3 opções com âncora no meio -->
+<section class="alt" id="precos">
+  <div class="wrap">
+    <div class="sec-head center"><span class="eyebrow">Preços</span><h2>Escolha o convite da sua festa</h2><p class="lead">Preço justo, sem mensalidade e sem surpresa. Você paga 50% para começar e 50% só depois de aprovar.</p></div>
+    <div class="prices">
+      <div class="card price"><h3>Convite Arte</h3><p class="for">Para quem quer algo lindo e rápido.</p>
+        <div class="amount"><sup>R$</sup>47</div><div class="per">Entrega em até 24h</div>
+        <ul><li>Arte exclusiva em alta qualidade</li><li>PNG + PDF prontos para WhatsApp</li><li>Versão para Status</li><li>1 rodada de ajustes</li></ul>
+        <a class="btn btn-ghost" data-wa="Arte (R$ 47)" href="#pedido">Quero o Arte</a></div>
+      <div class="card price top"><span class="badge">⭐ Recomendado</span><h3>Convite Interativo</h3><p class="for">O equilíbrio perfeito entre preço e encanto.</p>
+        <div class="amount"><sup>R$</sup>127</div><div class="per">≈ R$ 1,59 por convidado (festa de 80)</div>
+        <ul><li><b>Tudo do Arte</b></li><li>Site-convite com link exclusivo</li><li>Convidados ilimitados</li><li>Contagem regressiva + mapa + Pix</li><li>Confirmação automática no WhatsApp</li><li>Galeria com até 10 fotos</li><li>2 rodadas de ajustes</li></ul>
+        <a class="btn btn-primary" data-wa="Interativo (R$ 127)" href="#pedido"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><use href="#wa"/></svg> Quero o Interativo</a></div>
+      <div class="card price"><h3>Convite VIP</h3><p class="for">Para casamentos, 15 anos e grandes momentos.</p>
+        <div class="amount"><sup>R$</sup>197</div><div class="per">Experiência completa</div>
+        <ul><li><b>Tudo do Interativo</b></li><li>Link com o nome de cada convidado (até 60)</li><li>Lista organizada de confirmados</li><li>Agradecimento pós-festa</li><li>Ajustes ilimitados até a festa</li><li>No ar por 6 meses</li></ul>
+        <a class="btn btn-ghost" data-wa="VIP (R$ 197)" href="#pedido">Quero o VIP</a></div>
+    </div>
+    <p class="pay-note">💳 Pix · 50% para começar · 50% só na aprovação<br><span>Com pressa? Entrega expressa em até 6h por + R$ 30.</span></p>
+  </div>
+</section>
+
+<!-- FUNDADORES: transparência sobre ser novo + troca justa (desconto por avaliação sincera) -->
+<section id="fundadores">
+  <div class="wrap">
+    <div class="founders">
+      <span class="eyebrow">Clientes fundadores</span>
+      <h2>Seja um dos 10 primeiros — e ganhe 25% de desconto.</h2>
+      <p>Vou ser transparente: os Convites Refinados estão começando agora. Em vez de inventar depoimentos, prefiro construir minha reputação do jeito certo — com clientes reais e felizes.</p>
+      <p>Por isso, os <strong>10 primeiros convites têm 25% de desconto</strong> em qualquer pacote. Em troca, peço só sua avaliação sincera depois da festa.</p>
+      <div class="f-prices">
+        <div><span>Arte</span><s>R$ 47</s><b>R$ 35</b></div>
+        <div class="hl"><span>Interativo</span><s>R$ 127</s><b>R$ 95</b></div>
+        <div><span>VIP</span><s>R$ 197</s><b>R$ 147</b></div>
+      </div>
+      <div class="slots"><span data-vagas>10</span> de 10 vagas de fundador disponíveis<div class="bar"><i data-vagas-bar style="width:100%"></i></div></div>
+      <a class="btn btn-primary" data-wa="com o desconto de cliente fundador" href="#pedido"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><use href="#wa"/></svg> Quero minha vaga de fundador</a>
+      <p class="f-terms">A garantia continua valendo normalmente. Quando as 10 vagas acabarem, o desconto sai do ar.</p>
+    </div>
+  </div>
+</section>
+
+<!-- GARANTIA: reversão total de risco -->
+<section class="alt" id="garantia">
+  <div class="wrap guar">
+    <div class="seal"><span>Garantia</span><b>100%</b><span>Convite<br>Perfeito</span></div>
+    <div>
+      <span class="eyebrow">Risco zero para você</span>
+      <h2>Ou você ama, ou recebe seu dinheiro de volta.</h2>
+      <p>Você paga só 50% para eu começar. <strong>Se a primeira prévia não te encantar, eu devolvo 100% do sinal no mesmo dia</strong> — sem perguntas, sem letras miúdas. O restante você só paga quando amar o resultado.</p>
+    </div>
+  </div>
+</section>
+
+<!-- AUTORIDADE + HUMANIZAÇÃO: pessoa real, formação comprovável sob demanda -->
+<section id="sobre">
+  <div class="wrap about">
+    <div class="photo-col">
+      <div class="photo">
+        <img src="assets/img/wagner.jpg" alt="Wagner, criador dos Convites Refinados" width="640" height="640" loading="lazy">
+        <span class="cred">🎓 Formação Full-Stack</span>
+      </div>
+      <button class="cert-btn" type="button" data-open-cert>Ver formação e certificados</button>
+    </div>
+    <div>
+      <span class="eyebrow">Quem cuida do seu convite</span>
+      <h2>Prazer, Wagner 👋</h2>
+      <p>Sou de Juiz de Fora e tenho formação em Desenvolvimento Full-Stack pela Trybe: <strong>1.500 horas</strong> aprendendo a construir sites de verdade.</p>
+      <p>É por isso que seu convite não é um modelo pronto de aplicativo: ele é feito do zero, leve, seguro e com o cuidado que eu teria com a festa da minha própria família.</p>
+      <p>Aqui não tem robô nem central de atendimento: você fala direto comigo, do primeiro “oi” até o último convidado confirmar.</p>
+      <ul class="facts"><li>📍 Juiz de Fora · MG — atendo todo o Brasil</li><li>💬 Respostas rápidas das 9h às 20h</li><li>🔒 Pix em nome de Wagner Stephan Rodrigues Monteiro</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ: objeções respondidas antes de virarem dúvida -->
+<section class="alt" id="duvidas">
+  <div class="wrap">
+    <div class="sec-head center"><span class="eyebrow">Dúvidas</span><h2>Perguntas frequentes</h2></div>
+    <div class="faq">
+      <details open><summary>Meus convidados precisam baixar algum aplicativo?</summary><p>Não. O convite é um link que abre direto no navegador, em qualquer celular — inclusive no dos avós.</p></details>
+      <details><summary>É seguro pagar por Pix para alguém que eu não conheço?</summary><p>Entendo a dúvida, e por isso o pagamento é dividido: você paga só 50% para começar, vê a prévia funcionando no seu celular e só então paga o restante. O Pix é em nome de Wagner Stephan Rodrigues Monteiro, sempre com comprovante — e, se a prévia não te agradar, o sinal volta para você no mesmo dia.</p></details>
+      <details><summary>E se eu precisar mudar a data, o horário ou o local?</summary><p>Sem problema. Alterações de informação são gratuitas até o dia da festa, e o link continua o mesmo.</p></details>
+      <details><summary>Quantos convidados posso ter?</summary><p>No Interativo, ilimitados: é um único link para todo mundo. No VIP, até 60 links com o nome de cada convidado ou família.</p></details>
+      <details><summary>Em quanto tempo fica pronto?</summary><p>A prévia chega em até 24h depois que você me manda as informações. Com a entrega expressa, em até 6h.</p></details>
+      <details><summary>Dá para usar personagem de desenho?</summary><p>Por respeito aos direitos autorais, não uso personagens licenciados. Mas crio temas inspirados — cores, elementos e clima — que ficam lindos e exclusivos.</p></details>
+      <details><summary>Atende fora de Juiz de Fora?</summary><p>Sim! Todo o atendimento é online, para qualquer cidade do Brasil.</p></details>
+      <details><summary>Por quanto tempo o convite fica no ar?</summary><p>Até 30 dias depois da festa. No VIP, 6 meses — para você guardar de lembrança.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="final" id="pedido">
+  <div class="wrap">
+    <h2>Sua festa merece começar antes do grande dia.</h2>
+    <p>Peça agora, receba a prévia em até 24h e só pague o restante quando amar o resultado.</p>
+    <a class="btn btn-primary" data-wa href="#pedido"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><use href="#wa"/></svg> Quero meu convite no WhatsApp</a>
+    <p class="scarce">Para manter o capricho em cada convite, atendo no máximo 3 pedidos por dia.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><div class="logo">Convites Refinados</div>Juiz de Fora · MG · Atendimento online para todo o Brasil</div>
+    <div>Pagamento via Pix · Seus dados não são compartilhados<br>© 2026 Convites Refinados</div>
+  </div>
+</footer>
+
+<a class="float-wa" data-wa href="#pedido"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><use href="#wa"/></svg> Pedir meu convite</a>
+
+<!-- Certificados: fechados por padrão, abertos só por quem quiser saber mais -->
+<dialog class="cert-modal" id="certificados" aria-labelledby="cert-titulo">
+  <div class="cert-inner">
+    <button class="cert-close" type="button" data-close-cert aria-label="Fechar">×</button>
+    <span class="eyebrow">Formação</span>
+    <h3 id="cert-titulo">Desenvolvimento Full-Stack · Trybe</h3>
+    <p>12 meses e 1.500 horas/aula de front-end, back-end, ciência da computação e C#. É essa base que permite criar cada convite como um site de verdade, feito do zero.</p>
+    <figure class="cert-main">
+      <img id="cert-view" src="assets/certificados/formacao-full-stack.webp" alt="Certificado de conclusão da Formação em Desenvolvimento Full-Stack" width="632" height="489">
+      <figcaption id="cert-legenda">Formação completa · 1.500 h</figcaption>
+    </figure>
+    <div class="cert-thumbs">
+      <button type="button" aria-pressed="true" data-cert="formacao-full-stack" data-legenda="Formação completa · 1.500 h"><img src="assets/certificados/formacao-full-stack.webp" alt="" loading="lazy">Formação</button>
+      <button type="button" aria-pressed="false" data-cert="modulo-2-front-end" data-legenda="Módulo 2 · Front-End · 405 h"><img src="assets/certificados/modulo-2-front-end.webp" alt="" loading="lazy">Front-End</button>
+      <button type="button" aria-pressed="false" data-cert="modulo-3-back-end" data-legenda="Módulo 3 · Back-End · 410 h"><img src="assets/certificados/modulo-3-back-end.webp" alt="" loading="lazy">Back-End</button>
+      <button type="button" aria-pressed="false" data-cert="modulo-4-ciencia-da-computacao" data-legenda="Módulo 4 · Ciência da Computação · 140 h"><img src="assets/certificados/modulo-4-ciencia-da-computacao.webp" alt="" loading="lazy">Ciência da Computação</button>
+      <button type="button" aria-pressed="false" data-cert="modulo-5-csharp" data-legenda="Módulo 5 · Certificação em C# · 270 h"><img src="assets/certificados/modulo-5-csharp.webp" alt="" loading="lazy">C#</button>
+    </div>
+    <p class="cert-note">Certificados emitidos pela Trybe em nome de Wagner Stephan Rodrigues Monteiro.</p>
+  </div>
+</dialog>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.4-6c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8.9-.3.2-.5 0a6.5 6.5 0 0 1-3.2-2.8c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.7-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.6.3 2.7 2.7 0 0 0-.9 2 4.7 4.7 0 0 0 1 2.5 10.8 10.8 0 0 0 4.1 3.7c1.5.6 2.1.7 2.9.6a2.4 2.4 0 0 0 1.6-1.1 2 2 0 0 0 .1-1.1c0-.2-.2-.2-.4-.3Z"/></symbol></svg>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
